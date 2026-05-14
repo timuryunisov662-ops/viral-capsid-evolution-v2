@@ -1,0 +1,14 @@
+# This configuration was generated automatically.
+# The user is free to edit this config if he know
+# how to do that. Read TOR documentation before...
+
+SocksPort 9250    # Default: Bind to localhost:9250 for local connections.
+ControlPort 9251
+CookieAuthentication 1
+DormantCanceledByStartup 1
+DataDirectory /home/new/data/tor/data
+Log notice stdout
+AvoidDiskWrites 1
+GeoIPFile /home/new/data/tor/geoip
+GeoIPv6File /home/new/data/tor/geoip6
+KeepalivePeriod 10

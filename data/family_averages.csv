@@ -1,0 +1,17 @@
+family,n_proteins,avg_helix,avg_strand,avg_instability,avg_gravy,avg_pI
+Leviviridae,1,0.163,0.434,17.88,0.006,8.0
+Tombusviridae,1,0.035,0.44,29.09,-0.011,6.81
+Virgaviridae,2,0.382,0.045,30.36,-0.198,4.91
+Bromoviridae,2,0.065,0.305,31.03,0.216,6.18
+Orthomyxoviridae,1,0.335,0.147,31.05,-0.038,6.15
+Polyomaviridae,1,0.029,0.295,32.07,-0.478,5.39
+Siphoviridae,1,0.097,0.469,32.32,-0.609,5.39
+Parvoviridae,2,0.268,0.171,32.58,-0.242,5.85
+Coronaviridae,1,0.311,0.165,32.61,-0.767,9.64
+Adenoviridae,1,0.054,0.477,33.46,0.014,5.06
+Nodaviridae,2,0.372,0.172,33.87,0.093,5.05
+Reoviridae,2,0.059,0.483,35.35,-0.098,7.23
+Picornaviridae,1,0.05,0.3,35.53,-0.483,7.71
+Podoviridae,1,0.049,0.296,37.18,0.002,5.43
+Papillomaviridae,1,0.111,0.32,38.73,-0.384,6.55
+Retroviridae,2,0.401,0.197,44.59,-0.264,7.53

@@ -1,0 +1,151 @@
+# Tor state file last generated on 2026-05-14 09:31:34 local time
+# Other times below are in UTC
+# You *do not* need to edit this file.
+
+CircuitBuildTimeBin 115 1
+CircuitBuildTimeBin 135 2
+CircuitBuildTimeBin 145 4
+CircuitBuildTimeBin 155 12
+CircuitBuildTimeBin 165 12
+CircuitBuildTimeBin 175 15
+CircuitBuildTimeBin 185 30
+CircuitBuildTimeBin 195 28
+CircuitBuildTimeBin 205 45
+CircuitBuildTimeBin 215 49
+CircuitBuildTimeBin 225 42
+CircuitBuildTimeBin 235 45
+CircuitBuildTimeBin 245 32
+CircuitBuildTimeBin 255 38
+CircuitBuildTimeBin 265 36
+CircuitBuildTimeBin 275 30
+CircuitBuildTimeBin 285 26
+CircuitBuildTimeBin 295 20
+CircuitBuildTimeBin 305 30
+CircuitBuildTimeBin 315 21
+CircuitBuildTimeBin 325 22
+CircuitBuildTimeBin 335 22
+CircuitBuildTimeBin 345 17
+CircuitBuildTimeBin 355 11
+CircuitBuildTimeBin 365 15
+CircuitBuildTimeBin 375 18
+CircuitBuildTimeBin 385 20
+CircuitBuildTimeBin 395 9
+CircuitBuildTimeBin 405 6
+CircuitBuildTimeBin 415 15
+CircuitBuildTimeBin 425 18
+CircuitBuildTimeBin 435 11
+CircuitBuildTimeBin 445 11
+CircuitBuildTimeBin 455 7
+CircuitBuildTimeBin 465 11
+CircuitBuildTimeBin 475 8
+CircuitBuildTimeBin 485 8
+CircuitBuildTimeBin 495 8
+CircuitBuildTimeBin 505 8
+CircuitBuildTimeBin 515 10
+CircuitBuildTimeBin 525 6
+CircuitBuildTimeBin 535 7
+CircuitBuildTimeBin 545 11
+CircuitBuildTimeBin 555 4
+CircuitBuildTimeBin 565 5
+CircuitBuildTimeBin 575 4
+CircuitBuildTimeBin 585 5
+CircuitBuildTimeBin 595 3
+CircuitBuildTimeBin 605 3
+CircuitBuildTimeBin 615 2
+CircuitBuildTimeBin 625 2
+CircuitBuildTimeBin 635 6
+CircuitBuildTimeBin 645 1
+CircuitBuildTimeBin 655 1
+CircuitBuildTimeBin 665 3
+CircuitBuildTimeBin 685 2
+CircuitBuildTimeBin 695 3
+CircuitBuildTimeBin 705 3
+CircuitBuildTimeBin 715 2
+CircuitBuildTimeBin 735 1
+CircuitBuildTimeBin 755 3
+CircuitBuildTimeBin 775 1
+CircuitBuildTimeBin 795 1
+CircuitBuildTimeBin 805 1
+CircuitBuildTimeBin 815 2
+CircuitBuildTimeBin 835 1
+CircuitBuildTimeBin 875 1
+CircuitBuildTimeBin 955 1
+CircuitBuildTimeBin 1025 1
+CircuitBuildTimeBin 1035 1
+CircuitBuildTimeBin 1045 1
+CircuitBuildTimeBin 1065 2
+CircuitBuildTimeBin 1075 1
+CircuitBuildTimeBin 1155 1
+CircuitBuildTimeBin 1355 1
+CircuitBuildTimeBin 1385 1
+CircuitBuildTimeBin 1495 2
+CircuitBuildTimeBin 2075 1
+CircuitBuildTimeBin 12375 1
+CircuitBuildTimeBin 15925 1
+CircuitBuildTimeBin 18985 1
+CircuitBuildTimeBin 20535 1
+CircuitBuildAbandonedCount 15
+Dormant 0
+Guard in=default rsa_id=AD0FCFD83EA4899DB34735E599701592DEA13690 nickname=torbogen sampled_on=2026-04-18T01:43:01 sampled_idx=0 sampled_by=0.4.8.10 listed=1 confirmed_on=2026-04-18T04:57:49 confirmed_idx=1 pb_use_attempts=66.000000 pb_use_successes=66.000000 pb_circ_attempts=258.000000 pb_circ_successes=252.000000 pb_successful_circuits_closed=251.000000 pb_collapsed_circuits=1.000000 pb_timeouts=3.000000
+Guard in=default rsa_id=9B260AFE88F69D6C7C981173E21AD8243CA7C42A nickname=yourPrivacyMatter sampled_on=2026-04-17T00:02:39 sampled_idx=1 sampled_by=0.4.8.10 listed=1 confirmed_on=2026-04-15T19:39:13 confirmed_idx=0 pb_use_attempts=51.250000 pb_use_successes=51.250000 pb_circ_attempts=250.000000 pb_circ_successes=243.000000 pb_successful_circuits_closed=243.000000 pb_timeouts=3.000000
+Guard in=default rsa_id=F507D9EEC750FCE6020EF8450D9A25DBE7ADA92A nickname=JACKofNINES sampled_on=2026-04-14T03:23:29 sampled_idx=2 sampled_by=0.4.8.10 listed=1 confirmed_on=2026-04-19T08:48:37 confirmed_idx=2
+Guard in=default rsa_id=A2A3B91E706D5FC1B90B0BF4EB6F8C5EC18EA181 nickname=prsv sampled_on=2026-04-13T15:33:07 sampled_idx=3 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=1D57EFEA3442E68993E7C21E7C1F350E83BFFAF9 nickname=rapsodync sampled_on=2026-04-13T22:41:56 sampled_idx=4 sampled_by=0.4.8.10 listed=1 confirmed_on=2026-04-29T06:51:17 confirmed_idx=5
+Guard in=default rsa_id=7515F6CB484BF3BECF87556EFF1768FDD2EE35BC nickname=gergernet2 sampled_on=2026-04-14T08:47:18 sampled_idx=5 sampled_by=0.4.8.10 unlisted_since=2026-05-11T12:07:32 listed=0
+Guard in=default rsa_id=79C42B034E4D95A3B026F0F55B75F64557E027B3 nickname=koixazk sampled_on=2026-04-19T12:05:39 sampled_idx=6 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=75CE164DC89DAEE3C06CEEA08A723172F8456D6B nickname=tsusurf sampled_on=2026-04-13T08:15:05 sampled_idx=7 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=D4AC239872E86E3912A06AE269AA7F5CCB67239D nickname=OnionCake sampled_on=2026-04-16T15:59:36 sampled_idx=8 sampled_by=0.4.8.10 unlisted_since=2026-04-27T23:26:49 listed=0
+Guard in=default rsa_id=AE1E8ABA00292A1ADF5A5F70AC9ADDB2F1FAA4DA nickname=forest21 sampled_on=2026-04-20T22:52:55 sampled_idx=9 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=9454F82D47EBA0CB0C2A4BFE7966181DBF108147 nickname=F3Netze sampled_on=2026-04-19T18:34:09 sampled_idx=10 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=675CFAC38BE3C9A26C3A2DD7CBC0E616F68624CA nickname=mullbinde5 sampled_on=2026-04-12T22:39:10 sampled_idx=11 sampled_by=0.4.8.10 unlisted_since=2026-04-30T05:59:20 listed=0
+Guard in=default rsa_id=970506A23F2A8ADACA4283084A83395D6A0A8DE4 nickname=1Grelay2 sampled_on=2026-04-23T00:30:01 sampled_idx=12 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=916DC3199F639168CD20AEC4D45969268E807699 nickname=defcon777 sampled_on=2026-04-22T20:50:44 sampled_idx=13 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=DFB5CE34FE6F5D9C56377F38E86B3E55FFFA1830 nickname=molnar sampled_on=2026-04-20T20:56:07 sampled_idx=14 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=7A9B5A7321B905B9FF1900D4FC7A7AB858C45A59 nickname=viennaOnTheRunnn sampled_on=2026-04-21T21:23:26 sampled_idx=15 sampled_by=0.4.8.10 unlisted_since=2026-04-30T10:53:52 listed=0
+Guard in=default rsa_id=EC5A78D5974701196C93E9D326B8672BC04FAB7C nickname=tritium1 sampled_on=2026-04-14T20:15:45 sampled_idx=16 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=5C426791CB47BDDDD97A71EB2EFC4CCC84DEB299 nickname=ReacTOR sampled_on=2026-04-13T00:09:35 sampled_idx=17 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=E85A70B7CC25D7B8505476077691B8B249285394 nickname=NTH147R1 sampled_on=2026-04-18T03:44:49 sampled_idx=18 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=6660DB631CBB2438C0F22727266B56177EE95E53 nickname=saba sampled_on=2026-04-21T07:46:49 sampled_idx=19 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=2CD23D10948D1C6039977852274F700278B39EE8 nickname=Rantallion sampled_on=2026-04-14T06:32:05 sampled_idx=20 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=F7B94B1A67B563459C6A7C6AD7D5B8031E127B26 nickname=NTH143R1 sampled_on=2026-04-18T16:51:27 sampled_idx=21 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=BF9EB7BC5BB039A6FC7F5A0CC124061BB1B8D2D1 nickname=as215248node3 sampled_on=2026-04-22T05:49:48 sampled_idx=22 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=B765B2B2C16D6A54BBAFFD23F2B746001158D6BC nickname=vorbot sampled_on=2026-04-15T21:47:41 sampled_idx=23 sampled_by=0.4.8.10 unlisted_since=2026-05-12T04:09:56 listed=0 confirmed_on=2026-04-22T21:53:49 confirmed_idx=3
+Guard in=default rsa_id=DA78144C70B15AE3EB04DE340DC8FADB80F1F495 nickname=FTPhalifaxRWTH sampled_on=2026-04-18T01:46:06 sampled_idx=24 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=74E8B68042A2774884BBF67E43ABEC4D9E5DF59A nickname=StarAppsTrenton sampled_on=2026-04-23T01:36:26 sampled_idx=25 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=0C475BA4D3AA3C289B716F95954CAD616E50C4E5 nickname=Freebird32 sampled_on=2026-04-23T18:30:27 sampled_idx=26 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=4B6A58C6E678F2B0F422D229F20284AB35194223 nickname=Charybdis4 sampled_on=2026-04-17T01:12:44 sampled_idx=27 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=728F97D5BCB131698814D8C713C2220C6E7267DE nickname=CanisLatrans sampled_on=2026-04-16T02:43:34 sampled_idx=28 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=DD0C8EEC5CA402A9FA4478F10C31A440F71F6885 nickname=chaosDelroth sampled_on=2026-04-16T07:07:19 sampled_idx=29 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=BBDDD774F78D5271561847C9DB35444C513BCABA nickname=Elore sampled_on=2026-04-21T14:03:58 sampled_idx=30 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=71986901178D81CBFD56484308B301D873E0760C nickname=loudandproud sampled_on=2026-04-14T22:00:07 sampled_idx=31 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=B204DE75B37064EF6A4C6BAF955C5724578D0B32 nickname=cry sampled_on=2026-04-19T09:44:35 sampled_idx=32 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=7C616D44E64880581541A3C2F686ACE6400CB5D3 nickname=prsv sampled_on=2026-04-21T17:39:42 sampled_idx=33 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=6DF9B54DF49AEB5992B9AF8D4ECFA7BCC7447A8B nickname=Belize sampled_on=2026-04-17T10:48:47 sampled_idx=34 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=4D70F05DD308A2EA5B671E440879BFADAC92860F nickname=arbitraryTessa1 sampled_on=2026-04-17T04:31:14 sampled_idx=35 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=1AD5D1AB1932F683B6CE40D85021FB4CA830E7F2 nickname=torud sampled_on=2026-04-17T08:52:40 sampled_idx=36 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=21A0107E04848E6A2A2B2EDC4356098C453A0E8E nickname=NTH48R1 sampled_on=2026-04-16T00:48:47 sampled_idx=37 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=36657BB7CE71B710B9DE5FB0FDF8CEC9475425FD nickname=prsv sampled_on=2026-04-18T16:05:19 sampled_idx=38 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=C51579E3A6611562DDF28FC67CCD16EE5E05717F nickname=NTH15R1 sampled_on=2026-04-15T03:32:48 sampled_idx=39 sampled_by=0.4.8.10 unlisted_since=2026-05-08T07:36:39 listed=0
+Guard in=default rsa_id=E645F246DFD44DECE5A9C25EF85D4BABB62C394C nickname=NTH146R1 sampled_on=2026-04-24T15:54:59 sampled_idx=40 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=8EED46FF99D4A237356D8B365F94B43F2444C0AD nickname=sciurus1 sampled_on=2026-04-14T14:12:46 sampled_idx=41 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=AE4EB5F6F34B0E424AA024D102771D35F954D9F4 nickname=norderney sampled_on=2026-04-17T16:40:56 sampled_idx=42 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=7362770CBA5B54C3123CFB243D8217531E2FA036 nickname=bauruine sampled_on=2026-04-15T10:27:00 sampled_idx=43 sampled_by=0.4.8.10 listed=1 confirmed_on=2026-04-25T12:31:21 confirmed_idx=4
+Guard in=default rsa_id=097D8390A998FBEBDBDA80BAC7D86F8AE606E4A6 nickname=MetalsAU sampled_on=2026-04-25T12:48:35 sampled_idx=44 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=F221B8FB2815694918F4EDD7D52633B5162AD7CD nickname=relayU410 sampled_on=2026-04-23T20:43:05 sampled_idx=45 sampled_by=0.4.8.10 unlisted_since=2026-04-27T21:44:12 listed=0
+Guard in=default rsa_id=370A11E126D5D7FF4FB1AB4C1A52619A306554E5 nickname=iloveanonymity sampled_on=2026-04-14T23:01:31 sampled_idx=46 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=B217C155BABB1FA76551F908475E59BC097F903C nickname=tp1 sampled_on=2026-04-26T08:03:47 sampled_idx=47 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=EFAE1B9DF949F47A57382191638D30B4F8FAEBD3 nickname=GhostPacket2026 sampled_on=2026-04-19T22:52:06 sampled_idx=48 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=79361CDC196241A74E50F74A164E8FEFB77C3EA2 nickname=shabaamsahdeeq sampled_on=2026-04-19T21:40:15 sampled_idx=49 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=5A25BB43BB0EE578FDE735A75C028225AA4A13E2 nickname=xrl4tjdevde sampled_on=2026-04-14T23:09:19 sampled_idx=50 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=7CE5502D462FFC4CA98C9F22E89D8315CEF598E3 nickname=zgato sampled_on=2026-04-17T16:14:47 sampled_idx=51 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=C29AE870109957843E2CAC9BF6D3FCA2E46DDDEE nickname=sammysam sampled_on=2026-04-20T01:34:13 sampled_idx=52 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=3276980E8C30914750FF488B7339F753E96322DA nickname=TORstenExit02 sampled_on=2026-04-14T12:36:08 sampled_idx=53 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=E55C8F2B77667554CEFE96F354B9EF3A0EBDAF40 nickname=torexitams04 sampled_on=2026-04-25T11:50:26 sampled_idx=54 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=706F54AC939A65DBE31D01E2682BF2145E38A269 nickname=devilusesPRA sampled_on=2026-04-14T23:21:56 sampled_idx=55 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=CC004E20B4E30D42B3BA1A1661640C50611112F5 nickname=NTH55R1 sampled_on=2026-04-19T23:02:45 sampled_idx=56 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=0423E2E9710128393437D41C08941C312A8F97FF nickname=MeinIPv6Relay sampled_on=2026-04-22T13:52:16 sampled_idx=57 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=E2E12B9C1DAEF45F3448BCE72CD28C382A9D5AD7 nickname=DaSoocha sampled_on=2026-04-22T12:16:15 sampled_idx=58 sampled_by=0.4.8.10 listed=1
+Guard in=default rsa_id=A7A6BAAE17FB162164327C34229E7D0D81D4DC82 nickname=gaara sampled_on=2026-04-19T01:19:23 sampled_idx=59 sampled_by=0.4.8.10 listed=1
+LastWritten 2026-05-14 06:31:34
+TorVersion Tor 0.4.8.10 (git-680415826c5fd786)
+TotalBuildTimes 889
